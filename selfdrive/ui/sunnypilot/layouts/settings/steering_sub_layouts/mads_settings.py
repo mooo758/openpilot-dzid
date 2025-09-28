@@ -95,8 +95,6 @@ class MadsSettingsLayout(Widget):
 
     if brand == "rivian":
       return True
-    elif brand == "tesla":
-      return not (ui_state.CP_SP is not None and ui_state.CP_SP.flags & TeslaFlagsSP.HAS_VEHICLE_BUS)
     return False
 
   def _update_steering_mode_description(self, button_index: int):
